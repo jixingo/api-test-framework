@@ -1,0 +1,32 @@
+[
+    {
+        "username": "test",
+        "password": "123456",
+        "expected_status": 200,
+        "description": "正常登录"
+    },
+    {
+        "username": "admin",
+        "password": "admin123",
+        "expected_status": 200,
+        "description": "管理员登录"
+    },
+    {
+        "username": "",
+        "password": "123456",
+        "expected_status": 200,
+        "description": "用户名为空"
+    },
+    {
+        "username": "test",
+        "password": "",
+        "expected_status": 200,
+        "description": "密码为空"
+    },
+    {
+        "username": "wrong",
+        "password": "wrong",
+        "expected_status": 200,
+        "description": "错误凭证（httpbin始终返回200）"
+    }
+]
