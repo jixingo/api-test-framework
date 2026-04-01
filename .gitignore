@@ -1,0 +1,17 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 测试报告
+report/
+reports/
+*.html
+
+# pytest 缓存
+.pytest_cache/
+
+# IDE 配置（可选）
+.idea/
+.vscode/
